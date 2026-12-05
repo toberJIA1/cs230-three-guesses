@@ -1,0 +1,6 @@
+{
+  "endpoint_steps": 69240,
+  "decision_time_utc": "2026-12-04T23:46:30Z",
+  "status": "Stopped before the planned time limit, after reviewing development scores and before terminal test evaluation.",
+  "reason": "In the one mixed-model seed available at 129825 steps, MASSIVE development top-three coverage rose from 78.34 to 78.68 percent. The last common milestone across all six runs was retained. The queued original-corpus control was cancelled before launch."
+}

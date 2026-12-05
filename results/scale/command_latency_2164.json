@@ -1,0 +1,62 @@
+{
+  "step": 2164,
+  "seed": 17,
+  "neural_weight": 0.25,
+  "weight_freeze_sha256": "1d47194f1a23a5c76e40592cb9dbbb1d1f01efc519a27f8ad7687f9a32e096f3",
+  "model_sha256": "a480121e8aab754b5a4edf1d6897ae29a547ce9225410b71a7fbe09f453e6334",
+  "torch": "2.15.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "device": "Mac CPU, one PyTorch thread",
+  "cases": 40,
+  "aligned_ids": [
+    6952,
+    13816,
+    14175,
+    3045
+  ],
+  "warmup_id": 11980,
+  "positions": 657,
+  "shortlist_set_mismatches": 0,
+  "rounds": [
+    {
+      "count": {
+        "p50_ms": 0.021,
+        "p95_ms": 0.031
+      },
+      "mode": {
+        "p50_ms": 0.311875,
+        "p95_ms": 0.328417
+      }
+    },
+    {
+      "count": {
+        "p50_ms": 0.019417,
+        "p95_ms": 0.02925
+      },
+      "mode": {
+        "p50_ms": 0.310042,
+        "p95_ms": 0.327
+      }
+    },
+    {
+      "count": {
+        "p50_ms": 0.020125,
+        "p95_ms": 0.030209
+      },
+      "mode": {
+        "p50_ms": 0.313167,
+        "p95_ms": 0.330708
+      }
+    }
+  ],
+  "median_round_quantiles": {
+    "count": {
+      "p50_ms": 0.020125,
+      "p95_ms": 0.030209
+    },
+    "mode": {
+      "p50_ms": 0.311875,
+      "p95_ms": 0.328417
+    }
+  }
+}

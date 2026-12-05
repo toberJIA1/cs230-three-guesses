@@ -1,0 +1,59 @@
+{
+  "seed": 17,
+  "arm": "ce",
+  "steps": 512,
+  "contexts": 16384,
+  "changed_parameter_tensors": 53,
+  "protocol_sha256": "f3a6e178942f103061fbbf668761899fa2998a12984f27589177d48b78be5dfe",
+  "parent_sha256": "ac8b3ef1d77a758585ea6452aa241e2355572dddaf1f83a753099ce8bec06910",
+  "checkpoint_sha256": "258b65966e8fcc89130d118193c3234801d70b46fe37e712922ebd8f5746adf2",
+  "device": "mps",
+  "torch": "2.15.0",
+  "trace": [
+    {
+      "step": 1,
+      "cross_entropy": 2.3242440223693848,
+      "objective": 2.3242440223693848
+    },
+    {
+      "step": 64,
+      "cross_entropy": 1.6832239627838135,
+      "objective": 1.6832239627838135
+    },
+    {
+      "step": 128,
+      "cross_entropy": 1.6761205196380615,
+      "objective": 1.6761205196380615
+    },
+    {
+      "step": 192,
+      "cross_entropy": 1.758122205734253,
+      "objective": 1.758122205734253
+    },
+    {
+      "step": 256,
+      "cross_entropy": 1.1377054452896118,
+      "objective": 1.1377054452896118
+    },
+    {
+      "step": 320,
+      "cross_entropy": 1.1518805027008057,
+      "objective": 1.1518805027008057
+    },
+    {
+      "step": 384,
+      "cross_entropy": 1.3690159320831299,
+      "objective": 1.3690159320831299
+    },
+    {
+      "step": 448,
+      "cross_entropy": 0.8358005285263062,
+      "objective": 0.8358005285263062
+    },
+    {
+      "step": 512,
+      "cross_entropy": 1.0071446895599365,
+      "objective": 1.0071446895599365
+    }
+  ]
+}

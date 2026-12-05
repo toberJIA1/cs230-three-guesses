@@ -1,0 +1,77 @@
+{
+  "seed": 17,
+  "arm": "bandit",
+  "steps": 512,
+  "contexts": 16384,
+  "changed_parameter_tensors": 53,
+  "protocol_sha256": "f3a6e178942f103061fbbf668761899fa2998a12984f27589177d48b78be5dfe",
+  "parent_sha256": "ac8b3ef1d77a758585ea6452aa241e2355572dddaf1f83a753099ce8bec06910",
+  "checkpoint_sha256": "9ad9fa4ad3742bfb0e84668df86efda668c41c78520ea95dc811fb6fa007989b",
+  "device": "mps",
+  "torch": "2.15.0",
+  "trace": [
+    {
+      "step": 1,
+      "cross_entropy": 2.3242440223693848,
+      "objective": 2.24685001373291,
+      "sampled_hit": 0.578125,
+      "policy_loss": -0.15478821098804474
+    },
+    {
+      "step": 64,
+      "cross_entropy": 1.688476324081421,
+      "objective": 1.609103798866272,
+      "sampled_hit": 0.625,
+      "policy_loss": -0.15874499082565308
+    },
+    {
+      "step": 128,
+      "cross_entropy": 1.6769986152648926,
+      "objective": 1.619497537612915,
+      "sampled_hit": 0.71875,
+      "policy_loss": -0.11500212550163269
+    },
+    {
+      "step": 192,
+      "cross_entropy": 1.762324571609497,
+      "objective": 1.7301411628723145,
+      "sampled_hit": 0.625,
+      "policy_loss": -0.06436692178249359
+    },
+    {
+      "step": 256,
+      "cross_entropy": 1.130784034729004,
+      "objective": 1.0315961837768555,
+      "sampled_hit": 0.7734375,
+      "policy_loss": -0.1983756721019745
+    },
+    {
+      "step": 320,
+      "cross_entropy": 1.1498945951461792,
+      "objective": 1.1146503686904907,
+      "sampled_hit": 0.765625,
+      "policy_loss": -0.07048855721950531
+    },
+    {
+      "step": 384,
+      "cross_entropy": 1.3768572807312012,
+      "objective": 1.2665584087371826,
+      "sampled_hit": 0.6484375,
+      "policy_loss": -0.2205977588891983
+    },
+    {
+      "step": 448,
+      "cross_entropy": 0.83296138048172,
+      "objective": 0.7880964279174805,
+      "sampled_hit": 0.828125,
+      "policy_loss": -0.0897299274802208
+    },
+    {
+      "step": 512,
+      "cross_entropy": 0.9983338117599487,
+      "objective": 0.8809071183204651,
+      "sampled_hit": 0.734375,
+      "policy_loss": -0.23485343158245087
+    }
+  ]
+}
