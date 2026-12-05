@@ -1,0 +1,137 @@
+{
+  "protocol": {
+    "seed": 230,
+    "steps": 512,
+    "batch": 16,
+    "context": 128,
+    "lr": 5e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "weight_decay": 0.1,
+    "clip_norm": 1.0,
+    "rank_weight": 0.5,
+    "temperature": 1.0,
+    "selection": "Use the last step for each arm; no checkpoint or hyperparameter selection from either evaluation split.",
+    "rank_loss": "CE + 0.5 * mean softplus(third-largest eligible competing logit minus target logit); BOS and UNK are not eligible for the rank term. CE includes all training targets.",
+    "start_sha256": "1286a4e1fad708706924d89ae11ce1376ce8a6ecfd02bb9404491398cba6aa9f",
+    "torch": "2.15.0",
+    "device": "mps",
+    "train_sha256": "242ea33ed703fdc0513ff5395a638f1cc1768da175711b4bf83b5ea22332c943",
+    "sampled_targets": 1048576
+  },
+  "arms": {
+    "ce": {
+      "log": [
+        {
+          "step": 1,
+          "ce": 2.063671350479126,
+          "objective": 2.063671350479126
+        },
+        {
+          "step": 64,
+          "ce": 1.9716541767120361,
+          "objective": 1.9716541767120361
+        },
+        {
+          "step": 128,
+          "ce": 2.1916017532348633,
+          "objective": 2.1916017532348633
+        },
+        {
+          "step": 192,
+          "ce": 2.2621469497680664,
+          "objective": 2.2621469497680664
+        },
+        {
+          "step": 256,
+          "ce": 1.837669014930725,
+          "objective": 1.837669014930725
+        },
+        {
+          "step": 320,
+          "ce": 1.9340965747833252,
+          "objective": 1.9340965747833252
+        },
+        {
+          "step": 384,
+          "ce": 2.2579073905944824,
+          "objective": 2.2579073905944824
+        },
+        {
+          "step": 448,
+          "ce": 2.2921857833862305,
+          "objective": 2.2921857833862305
+        },
+        {
+          "step": 512,
+          "ce": 1.8317546844482422,
+          "objective": 1.8317546844482422
+        }
+      ],
+      "seconds": 14.899626291007735,
+      "checkpoint_sha256": "f258f3e2e0f1bdd4b736f0d9af103ea0dcc58ee972daa3be2ec23ffa5b21b65e"
+    },
+    "ce_rank": {
+      "log": [
+        {
+          "step": 1,
+          "ce": 2.063671350479126,
+          "objective": 2.437525987625122,
+          "rank_penalty": 0.7477093935012817
+        },
+        {
+          "step": 64,
+          "ce": 1.9776625633239746,
+          "objective": 2.311403751373291,
+          "rank_penalty": 0.6674822568893433
+        },
+        {
+          "step": 128,
+          "ce": 2.2079715728759766,
+          "objective": 2.5867037773132324,
+          "rank_penalty": 0.757464587688446
+        },
+        {
+          "step": 192,
+          "ce": 2.2797226905822754,
+          "objective": 2.678318738937378,
+          "rank_penalty": 0.7971921563148499
+        },
+        {
+          "step": 256,
+          "ce": 1.8488190174102783,
+          "objective": 2.1480278968811035,
+          "rank_penalty": 0.5984175205230713
+        },
+        {
+          "step": 320,
+          "ce": 1.947615385055542,
+          "objective": 2.2639853954315186,
+          "rank_penalty": 0.6327401399612427
+        },
+        {
+          "step": 384,
+          "ce": 2.2697577476501465,
+          "objective": 2.659011125564575,
+          "rank_penalty": 0.7785065770149231
+        },
+        {
+          "step": 448,
+          "ce": 2.2988598346710205,
+          "objective": 2.6992416381835938,
+          "rank_penalty": 0.8007636666297913
+        },
+        {
+          "step": 512,
+          "ce": 1.8468345403671265,
+          "objective": 2.140251636505127,
+          "rank_penalty": 0.5868341326713562
+        }
+      ],
+      "seconds": 17.057393666007556,
+      "checkpoint_sha256": "227bd5896332ca07f449cc9f71c4087f36b765c57c304d496d7311d03236b933"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "definition": "Unicode case of each English sentence's initial code point, preserving source text.",
+  "cc100_train": {
+    "texts": 7831,
+    "upper": 4369,
+    "lower": 2038,
+    "other": 1424
+  },
+  "input_sha256": {
+    "train": "242ea33ed703fdc0513ff5395a638f1cc1768da175711b4bf83b5ea22332c943",
+    "flores_devtest": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+    "york": "7e6e3f230a5b7930ed9446bbd07b90ff0877e93ca04db3215cf2e8fc5d2a7f14",
+    "massive_test_500": "24e8809820564f7d1f4d0d28617ac36f198454cf7208331a829204fbfab2ec52"
+  },
+  "flores_devtest": {
+    "texts": 1012,
+    "upper": 999,
+    "lower": 2,
+    "other": 11
+  },
+  "york": {
+    "texts": 500,
+    "upper": 26,
+    "lower": 474,
+    "other": 0
+  },
+  "massive_test_500": {
+    "texts": 500,
+    "upper": 0,
+    "lower": 500,
+    "other": 0
+  }
+}

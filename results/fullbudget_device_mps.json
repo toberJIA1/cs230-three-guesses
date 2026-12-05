@@ -1,0 +1,9 @@
+{
+  "gpu": "Apple M4 Pro",
+  "unified_memory": "48 GB",
+  "macos": "27.2.1",
+  "python": "3.12.7",
+  "torch": "2.15.0",
+  "training_dtype": "float32",
+  "device": "mps"
+}

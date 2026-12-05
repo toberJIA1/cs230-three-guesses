@@ -1,0 +1,22 @@
+{
+  "seed": 230,
+  "steps": 512,
+  "batch": 16,
+  "context": 128,
+  "lr": 5e-05,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "weight_decay": 0.1,
+  "clip_norm": 1.0,
+  "rank_weight": 0.5,
+  "temperature": 1.0,
+  "selection": "Use the last step for each arm; no checkpoint or hyperparameter selection from either evaluation split.",
+  "rank_loss": "CE + 0.5 * mean softplus(third-largest eligible competing logit minus target logit); BOS and UNK are not eligible for the rank term. CE includes all training targets.",
+  "start_sha256": "1286a4e1fad708706924d89ae11ce1376ce8a6ecfd02bb9404491398cba6aa9f",
+  "torch": "2.15.0",
+  "device": "mps",
+  "train_sha256": "242ea33ed703fdc0513ff5395a638f1cc1768da175711b4bf83b5ea22332c943",
+  "sampled_targets": 1048576
+}

@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-12-02T09:50:05+00:00",
+  "context": "Follow-up to already analyzed FLORES and York benchmarks, frozen before any independent full-budget scores.",
+  "reference": "Seed 0 milestone, one-hour time-decay training schedule. Kept separate from step-scheduled replicas.",
+  "replica_seeds": [
+    17,
+    29,
+    43
+  ],
+  "replica_targets_per_seed": 283607040,
+  "fit": "For every replica minimize equally weighted language-mean top-three error on aligned FLORES dev IDs with zero-based index modulo five in {3,4}. Smallest weight wins a tie. Freeze before reading test text. No test-selected configurations or checkpoint selection.",
+  "weight_grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "fixed_reference_weight": 0.75,
+  "score": "For the same gold-prefix traces, CPU float32 forward pass, batch 8, normalized eligible vocabulary. All OOV targets count as misses.",
+  "datasets": {
+    "flores_devtest": {
+      "languages": 10,
+      "aligned_ids": 1012,
+      "positions": 1156149
+    },
+    "english_typing": {
+      "languages": 1,
+      "aligned_ids": 500,
+      "positions": 14310,
+      "phrase_sha256": "7e6e3f230a5b7930ed9446bbd07b90ff0877e93ca04db3215cf2e8fc5d2a7f14"
+    }
+  },
+  "systems": [
+    "ngram",
+    "transformer",
+    "fixed",
+    "refit",
+    "learned",
+    "cascade",
+    "mass",
+    "benefit"
+  ],
+  "primary_paired_contrasts": [
+    [
+      "fixed",
+      "ngram"
+    ],
+    [
+      "fixed",
+      "transformer"
+    ],
+    [
+      "cascade",
+      "ngram"
+    ],
+    [
+      "cascade",
+      "fixed"
+    ],
+    [
+      "refit",
+      "ngram"
+    ],
+    [
+      "refit",
+      "fixed"
+    ]
+  ],
+  "secondary_paired_contrasts": [
+    [
+      "benefit",
+      "cascade"
+    ],
+    [
+      "benefit",
+      "mass"
+    ]
+  ],
+  "uncertainty": "2,000 paired percentile bootstrap draws resampling whole sentence IDs across all ten translations or whole York phrases. Same draws across methods and seeds per benchmark. Seed 230. Within-run CIs reflect text sampling only. Report arithmetic mean, sample SD and range across the independently retrained replicas separately from the historical run. Hardware can differ across seeds. No ensemble or across-model significance test.",
+  "input_hashes": {
+    "hybrid_frozen.json": "3f6323902c1ab15553f06fca78b3492480ce5a6812a6cbc19571290d3933c6ea",
+    "benefit_router_frozen.json": "b814d4f7ca4892cc4b2407ba1f1fa230cbeb491ca63f6212bd7ea8f515a9c56e",
+    "routing_control_rule.json": "b3e7a3e4a0d609f5d808ba3a208ed49c052254e6f109651e23acff1a48b10e61"
+  }
+}

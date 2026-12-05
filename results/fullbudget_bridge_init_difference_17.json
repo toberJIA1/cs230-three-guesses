@@ -1,0 +1,385 @@
+{
+  "reference_initial_tensor_sha256": "097d0dd07b7fb456c2c01654ac153653d863c9a4bc00141f98795581d679f6ae",
+  "unique_parameters": 4508416,
+  "changed_values": 1635704,
+  "max_abs_diff": 4.6566128730773926e-08,
+  "rms_diff": 3.6443661253805125e-09,
+  "reference_rms": 0.03015960086006441,
+  "rms_diff_relative_to_reference_rms": 1.208360197566862e-07,
+  "by_state_key": {
+    "tok.weight": {
+      "values": 1217792,
+      "changed_values": 443940,
+      "max_abs_diff": 4.563480615615845e-08,
+      "rms_diff": 3.650214423138868e-09,
+      "reference_rms": 0.02000660564617357
+    },
+    "pos.weight": {
+      "values": 131072,
+      "changed_values": 47758,
+      "max_abs_diff": 3.771856427192688e-08,
+      "rms_diff": 3.643121404704985e-09,
+      "reference_rms": 0.020020294968191864
+    },
+    "blocks.0.ln1.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.0.ln1.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.0.ln2.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.0.ln2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.0.qkv.weight": {
+      "values": 196608,
+      "changed_values": 71573,
+      "max_abs_diff": 3.91155481338501e-08,
+      "rms_diff": 3.6606064257879995e-09,
+      "reference_rms": 0.019988552766179005
+    },
+    "blocks.0.qkv.bias": {
+      "values": 768,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.0.proj.weight": {
+      "values": 65536,
+      "changed_values": 23907,
+      "max_abs_diff": 3.4924596548080444e-08,
+      "rms_diff": 3.609387053320828e-09,
+      "reference_rms": 0.019905126897961218
+    },
+    "blocks.0.proj.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.0.mlp.0.weight": {
+      "values": 262144,
+      "changed_values": 95269,
+      "max_abs_diff": 3.818422555923462e-08,
+      "rms_diff": 3.6497214876612807e-09,
+      "reference_rms": 0.019943022864694543
+    },
+    "blocks.0.mlp.0.bias": {
+      "values": 1024,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.0.mlp.2.weight": {
+      "values": 262144,
+      "changed_values": 95333,
+      "max_abs_diff": 3.818422555923462e-08,
+      "rms_diff": 3.640522515810819e-09,
+      "reference_rms": 0.02000929914333795
+    },
+    "blocks.0.mlp.2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.1.ln1.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.1.ln1.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.1.ln2.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.1.ln2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.1.qkv.weight": {
+      "values": 196608,
+      "changed_values": 71900,
+      "max_abs_diff": 3.818422555923462e-08,
+      "rms_diff": 3.663240037985855e-09,
+      "reference_rms": 0.019963435543155068
+    },
+    "blocks.1.qkv.bias": {
+      "values": 768,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.1.proj.weight": {
+      "values": 65536,
+      "changed_values": 23946,
+      "max_abs_diff": 3.608874976634979e-08,
+      "rms_diff": 3.637641733731821e-09,
+      "reference_rms": 0.019921469109009438
+    },
+    "blocks.1.proj.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.1.mlp.0.weight": {
+      "values": 262144,
+      "changed_values": 95110,
+      "max_abs_diff": 4.0978193283081055e-08,
+      "rms_diff": 3.6708376671169793e-09,
+      "reference_rms": 0.020020648794181264
+    },
+    "blocks.1.mlp.0.bias": {
+      "values": 1024,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.1.mlp.2.weight": {
+      "values": 262144,
+      "changed_values": 95085,
+      "max_abs_diff": 3.8300640881061554e-08,
+      "rms_diff": 3.6428339702874077e-09,
+      "reference_rms": 0.020045912417766844
+    },
+    "blocks.1.mlp.2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.2.ln1.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.2.ln1.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.2.ln2.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.2.ln2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.2.qkv.weight": {
+      "values": 196608,
+      "changed_values": 71301,
+      "max_abs_diff": 3.91155481338501e-08,
+      "rms_diff": 3.6547118166852676e-09,
+      "reference_rms": 0.020007163679333095
+    },
+    "blocks.2.qkv.bias": {
+      "values": 768,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.2.proj.weight": {
+      "values": 65536,
+      "changed_values": 24065,
+      "max_abs_diff": 3.655441105365753e-08,
+      "rms_diff": 3.660535400272813e-09,
+      "reference_rms": 0.019966062799859137
+    },
+    "blocks.2.proj.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.2.mlp.0.weight": {
+      "values": 262144,
+      "changed_values": 95200,
+      "max_abs_diff": 4.470348358154297e-08,
+      "rms_diff": 3.6442530388678917e-09,
+      "reference_rms": 0.020046394162798863
+    },
+    "blocks.2.mlp.0.bias": {
+      "values": 1024,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.2.mlp.2.weight": {
+      "values": 262144,
+      "changed_values": 95419,
+      "max_abs_diff": 4.6333298087120056e-08,
+      "rms_diff": 3.646414549129671e-09,
+      "reference_rms": 0.019965642237783212
+    },
+    "blocks.2.mlp.2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.3.ln1.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.3.ln1.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.3.ln2.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "blocks.3.ln2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.3.qkv.weight": {
+      "values": 196608,
+      "changed_values": 71744,
+      "max_abs_diff": 4.1443854570388794e-08,
+      "rms_diff": 3.628074325267298e-09,
+      "reference_rms": 0.01997113213037262
+    },
+    "blocks.3.qkv.bias": {
+      "values": 768,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.3.proj.weight": {
+      "values": 65536,
+      "changed_values": 23891,
+      "max_abs_diff": 3.725290298461914e-08,
+      "rms_diff": 3.623206633938124e-09,
+      "reference_rms": 0.019996495443920372
+    },
+    "blocks.3.proj.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.3.mlp.0.weight": {
+      "values": 262144,
+      "changed_values": 95081,
+      "max_abs_diff": 4.6566128730773926e-08,
+      "rms_diff": 3.6533346958328536e-09,
+      "reference_rms": 0.019987196752699707
+    },
+    "blocks.3.mlp.0.bias": {
+      "values": 1024,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "blocks.3.mlp.2.weight": {
+      "values": 262144,
+      "changed_values": 95182,
+      "max_abs_diff": 4.190951585769653e-08,
+      "rms_diff": 3.6659841307590116e-09,
+      "reference_rms": 0.019952643328088458
+    },
+    "blocks.3.mlp.2.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "ln.weight": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 1.0
+    },
+    "ln.bias": {
+      "values": 256,
+      "changed_values": 0,
+      "max_abs_diff": 0.0,
+      "rms_diff": 0.0,
+      "reference_rms": 0.0
+    },
+    "head.weight": {
+      "values": 1217792,
+      "changed_values": 443940,
+      "max_abs_diff": 4.563480615615845e-08,
+      "rms_diff": 3.650214423138868e-09,
+      "reference_rms": 0.02000660564617357
+    }
+  },
+  "local_initial_tensor_sha256": "60225cfc59bb16d74fbc8b82ed429e6d29239d52d89132722fb54cd34353afcd",
+  "seed": 17,
+  "torch": "2.8.0+cu128"
+}

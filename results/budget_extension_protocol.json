@@ -1,0 +1,11 @@
+{
+  "seed": 17,
+  "parent_steps": 8655,
+  "extra_steps": 8655,
+  "window_seed": 2026120417,
+  "snapshots": [0, 4328, 8655],
+  "untagged_parent_sha256": "bb3f2c7c11abe02164e3d9f0257fa7ce16d38957d01e6669b5994819fee4afbf",
+  "tagged_parent_sha256": "57b30dbedba45c1c7c21b66f180a873ba367e9e6918e832dc94f36c097fea076",
+  "training": "Continue both final CUDA seed-17 AdamW, model and RNG states. Identical new random CC-100 windows, batch 64, context 512. Cosine decay from 0.0001 to 0.00001 across the extension. Keep final update.",
+  "evaluation": "FLORES development, original aligned zero-based IDs modulo 5 in {3,4}. Fixed 0.75 neural mixture. Equal-language mean character top-three rate; top-one secondary. Paired aligned-ID bootstrap, 2000 resamples, seed 230. Compare final to initial within each arm, final untagged to initial tagged, and final tagged to final untagged. No external test selection or early stopping."
+}

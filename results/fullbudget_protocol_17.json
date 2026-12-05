@@ -1,0 +1,31 @@
+{
+  "seed": 17,
+  "input_sha256": {
+    "train_char_model.py": "10e6d247d8780c447bb093eeb367b2f9e7d2e8f40ef41b93070d113521ed3d1d",
+    "data/train.txt": "242ea33ed703fdc0513ff5395a638f1cc1768da175711b4bf83b5ea22332c943",
+    "data/vocab.json": "7db9eb4312746491b78e7159ae5bf24e2621177b420d3f3b64489dd8502c8bb6"
+  },
+  "steps": 8655,
+  "batch": 64,
+  "context": 512,
+  "sampled_targets": 283607040,
+  "layers": 4,
+  "width": 256,
+  "heads": 4,
+  "dropout": 0.1,
+  "optimizer": "AdamW",
+  "adam_betas": [
+    0.9,
+    0.95
+  ],
+  "weight_decay": 0.1,
+  "gradient_clip": 1.0,
+  "loss": "cross entropy over all next-character targets",
+  "warmup_steps": 200,
+  "peak_lr": 0.001,
+  "schedule": "min(step/200,1) times step-indexed cosine 0.001 to 0.0001 over 8655 updates",
+  "precision": "float32, no autocast, CUDA TF32 disabled",
+  "sampling": "independent seeded CPU torch.Generator; all [8655,64] starts from randint(0,N-512-1)",
+  "evaluation": "final fixed step; already-used FLORES devtest and 500 English typing phrases",
+  "script_sha256": "662e7edb17c566ffab6b4686c4e1b75d56bf5089518f950a4733184107715aee"
+}

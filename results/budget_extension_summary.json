@@ -1,0 +1,62 @@
+{
+  "protocol_sha256": "0e978f8eb7d7159c520dbf97e4958a6ed60ae1eece77c38239b475f12cbfed82",
+  "aligned_development_ids": 398,
+  "languages": 10,
+  "character_positions": 439644,
+  "points": {
+    "untagged_0": {
+      "top3_percent": 67.38763832450746,
+      "top1_percent": 47.93621982935318
+    },
+    "tagged_0": {
+      "top3_percent": 67.69972008898787,
+      "top1_percent": 48.23827394138037
+    },
+    "untagged_4328": {
+      "top3_percent": 67.51860165626663,
+      "top1_percent": 48.1938084291068
+    },
+    "tagged_4328": {
+      "top3_percent": 67.77311247834821,
+      "top1_percent": 48.47786932680931
+    },
+    "untagged_8655": {
+      "top3_percent": 67.53893214248382,
+      "top1_percent": 48.279732387322014
+    },
+    "tagged_8655": {
+      "top3_percent": 67.84556073038226,
+      "top1_percent": 48.62282353797614
+    }
+  },
+  "contrasts": {
+    "untagged_8655_minus_untagged_0": {
+      "percentage_points": 0.15129381797635233,
+      "paired_text_ci95": [
+        0.09806064648596653,
+        0.1988628142066382
+      ]
+    },
+    "tagged_8655_minus_tagged_0": {
+      "percentage_points": 0.14584064139438624,
+      "paired_text_ci95": [
+        0.09703458849076192,
+        0.19192803958859733
+      ]
+    },
+    "untagged_8655_minus_tagged_0": {
+      "percentage_points": -0.16078794650405825,
+      "paired_text_ci95": [
+        -0.24989710252787917,
+        -0.07524346185521331
+      ]
+    },
+    "tagged_8655_minus_untagged_8655": {
+      "percentage_points": 0.3066285878984445,
+      "paired_text_ci95": [
+        0.21744880774552797,
+        0.4014972259104119
+      ]
+    }
+  }
+}

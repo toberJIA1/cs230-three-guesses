@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-12-02T10:29:31+00:00",
+  "phase": "Specified after historical and lower-budget studies, before inspecting new full-budget held-out scores. Separate follow-up with one paired seed.",
+  "primary_three_seeds": {
+    "mps": [
+      17
+    ],
+    "cuda": [
+      29,
+      43
+    ]
+  },
+  "bridge_seed": 17,
+  "training_stacks": [
+    "mps",
+    "cuda"
+  ],
+  "training_budget": {
+    "steps": 8655,
+    "batch": 64,
+    "context": 512,
+    "target_presentations": 283607040
+  },
+  "reference_eval_protocol_sha256": "b5e1bcda808b766c6cd36e1927fdf15c7d42aa01c6fe1b79cd63e37836eb4b51",
+  "preflight": "Reconstruct CPU initialization and full [8655,64] randint starting offsets against the same text and vocabulary on each stack. Hash actual contiguous little-endian tensor bytes, with state names, shapes and dtypes in fixed order. Compare both fingerprints and report any mismatch; if states or sampled offsets differ, qualify the inference. Do not claim isolation of device hardware.",
+  "checkpoint_rule": "Use only the final fixed-update checkpoint from each stack. Extra CUDA17 must remain outside all three-seed main aggregates.",
+  "score": "Use the same CPU stack and exact fullbudget_eval.py configurations on both final checkpoints; no threshold retuning from evaluation text. Development-refitted fixed weights, if shown, are selected separately on development text.",
+  "datasets": {
+    "flores_devtest": {
+      "languages": 10,
+      "aligned_ids": 1012,
+      "positions": 1156149
+    },
+    "english_typing": {
+      "languages": 1,
+      "aligned_ids": 500,
+      "positions": 14310,
+      "phrase_sha256": "7e6e3f230a5b7930ed9446bbd07b90ff0877e93ca04db3215cf2e8fc5d2a7f14"
+    }
+  },
+  "primary_metric": "Raw Transformer top-three error; report separately for FLORES and typing.",
+  "secondary_methods": [
+    "fixed",
+    "cascade",
+    "refit",
+    "learned",
+    "mass",
+    "benefit"
+  ],
+  "signed_effect": "1000 times (CUDA top-three error minus MPS top-three error). Positive means CUDA incurred MORE top-three misses per 1000; negative means fewer. Also report each raw error.",
+  "uncertainty": "2,000 paired percentile bootstrap draws, whole FLORES sentence ID jointly over ten languages or whole York phrase; same text draws on both stacks, seed 230; pointwise intervals conditional on these two fitted models. No test of equivalence or independent hardware-variance estimate.",
+  "scope": "Hardware, low-level kernels, dropout RNG and PyTorch stack may all differ; one paired seed describes the combined deployment stacks. No CUDA17 is substituted for MPS17 in the primary study."
+}

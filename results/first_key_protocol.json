@@ -1,0 +1,10 @@
+{
+  "registered_utc": "2026-12-04T08:29:15.601326+00:00",
+  "motivation": "Follow-up motivated by the earlier 500 MASSIVE IDs and the per-position comparison. The additional command IDs have not been scored.",
+  "cohort": "All remaining common MASSIVE 1.0 test IDs across the original ten locales. Exclude the whole aligned ID if any cleaned text is empty, matches a training line, or equals a same-locale text in the earlier 500. Retain duplicate strings within the replication by source ID.",
+  "comparison": "Three frozen CUDA seeds (17,29,43). At position zero replace the tagged fixed 75% neural mixture with the three most frequent CC-100 line-initial characters for the active keyboard locale. At all later positions both policies return the same tagged mixture on the same gold prefix.",
+  "primary": "Whole-text reduction in top-three misses per 1000 targets, macro over ten languages, then equally over three fixed seeds. Positive favors the replacement.",
+  "secondary": "First-character coverage for each policy; seed-specific whole-text gains. Report the result independent of its direction.",
+  "uncertainty": "2000 paired aligned command-ID resamples, fixed torch seed 230. Each draw is shared by all locales and fitted seeds. Percentile 95% interval.",
+  "previous_manifest_sha256": "cb75381d10b198b99420319f62d8cfed14a28be1686ad6ee091cce0c54c7a427"
+}
