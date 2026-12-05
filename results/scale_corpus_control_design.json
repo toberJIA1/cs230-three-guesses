@@ -1,0 +1,7 @@
+{
+  "scope": "Secondary matched-budget follow-up. Planned after the first 2,164-update three-seed checkpoint; primary longer experiment continues unchanged.",
+  "question": "At 8,655 additional updates, how does replacing original web text with the larger fresh-web corpus change coverage, with and without assistant-command training?",
+  "design": "Continue the original locale-conditioned parents for seeds 17, 29, 43 on the original CC-100 source lines reconstructed in source order for each locale. Match the primary model architecture, optimizer states, FP32 stack, per-locale window sampling, interpolator, LR horizon of 129825, and the 0 or 25 percent command-window fraction. Compare to the primary arms at exactly 8655 extra updates. Old text includes the original filtering and repetitions, so contrast includes corpus composition and amount.",
+  "evaluation": "Descriptive three-seed development comparison on the identical FLORES and MASSIVE IDs. Estimate fresh minus original in each command condition and their difference of differences, with paired aligned-ID bootstrap of 2000, seed 230. Report all four cells. Do not select the primary endpoint or deployment model from this analysis.",
+  "hardware_policy": "Run only after the long primary run releases the 3090, under the same memory guard. Same final operational cutoff, 2026-12-04 21:55 PST. Report only fully matched conditions."
+}

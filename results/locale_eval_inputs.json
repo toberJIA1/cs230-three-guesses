@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-12-02T11:33:47+00:00",
+  "context": "Immutable external source manifest and training-only BOS prior, pinned before scoring any locale-trained checkpoint.",
+  "locale_eval_protocol_sha256": "4e8c5a556b0a9e5e9aa4561e14e55cbf9960c1bff54dc81fcbea3db89c7f9e0b",
+  "massive_manifest_sha256": "cb75381d10b198b99420319f62d8cfed14a28be1686ad6ee091cce0c54c7a427",
+  "massive_source_sha256": "7df623fd2d300a4d235d6ee5bd396c9a28258d3a0ccb29abdb054506eba153f8",
+  "bos_prior_sha256": "fc2efde1e85208be5c750dac1dea31a91b176bfc5d0f0a7d863e0582d9834edb",
+  "observed_external_domain_before_evaluation": {
+    "aligned_ids": 500,
+    "clean_aligned_ids": 500
+  }
+}

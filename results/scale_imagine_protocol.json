@@ -1,0 +1,9 @@
+{
+  "source": "Keith Vertanen. Multilingual Datasets for Augmentative and Alternative Communication, MRL 2026. Multilingual Imagine, CC BY 4.0, https://zenodo.org/records/23565608",
+  "archive_md5": "ce5e71fec13925619e9fdcdc1e5610d4",
+  "archive_sha256": "2af5a86f7605c8d8434fa7f67f51adfa02276ed4f9732969944ad92ee9281419",
+  "scope": "A test-only transfer study, set before evaluating any model on Imagine. Evaluate the previously completed common 2164 checkpoint and, separately, the terminal common checkpoint of the unchanged primary training schedule. No checkpoint, data mixture, tokenizer or interpolation weight is selected on Imagine.",
+  "languages": {"en":"en","de":"de","fr":"fr","es":"es","ru":"ru","ar":"ar","zh-Hans":"zh-CN","ja":"ja"},
+  "filter": "Use the official Imagine test JSONs in language folders. Keep aligned IDs in original English file order, clean using the milestone rules, drop any ID having a blank or overlength translation or a full encoded utterance equal to any line in the original CC-100, fresh CC-100 or retained command training corpora. Then retain the first eligible ID for each distinct encoded utterance in each locale. Report filter counts. Symbol sequences use the same frozen vocabulary, including UNK.",
+  "methods": "Original locale-conditioned parent, fresh-web continuation and web/command continuation with the shared original lexicon and a fixed 0.75 neural weight. Also score a command-only locale lexicon and mixed weights with the command-mode weight previously selected on MASSIVE development. Three seeds. Measure equal-language top-three, top-one and first-character coverage, and aligned-ID bootstrap with 2000 draws seed 230 for the prespecified web/command minus fresh-web difference. Secondary transfer study; crowd-authored simulated messages, corrected English and machine translations, without real interaction timings."
+}

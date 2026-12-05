@@ -1,0 +1,12 @@
+{
+  "backend": "CPU float32, dropout enabled with matched RNG state",
+  "samples": 2,
+  "positions": 8,
+  "forward_equal": true,
+  "all_backbone_gradients_equal": true,
+  "initialization_rng_equal": true,
+  "nonzero_gradient_locale_ids": [
+    0,
+    4
+  ]
+}

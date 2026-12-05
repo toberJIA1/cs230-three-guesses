@@ -1,0 +1,7 @@
+{
+  "status": "Secondary sensitivity analysis fixed before scoring any continuation model on the terminal test.",
+  "scope": "Use normalized English-source spelling as one observable proxy for cross-ID template similarity. Group all ten aligned translations by this English comparison.",
+  "normalization": "Unicode NFKC, casefold, collapse whitespace, retain punctuation. Compare sets of character four-grams with one start and end boundary. Identical short strings count as identical.",
+  "threshold": 0.6,
+  "comparison": "Maximum Jaccard overlap against the English text of the 9,609 retained official command training IDs, excluding empty strings. Higher-overlap at >=0.60, lower-overlap otherwise. Report both sizes and terminal mixed-minus-web top-three differences with seed-fixed 2000 paired aligned-ID bootstrap intervals. The threshold is a diagnostic; lexical overlap does not establish semantic novelty."
+}

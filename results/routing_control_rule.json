@@ -1,0 +1,1 @@
+{"threshold":0.9074231386184692,"dev_call_rate":0.7089619446177448,"target_call_rate":0.7089478818852337,"comparison":"call when n-gram top3 mass <= threshold"}

@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "arms": [
+    "web",
+    "mixed"
+  ],
+  "additional_steps": [
+    8655
+  ],
+  "parent_steps": 8655,
+  "parent_sha256": {
+    "17": "57b30dbedba45c1c7c21b66f180a873ba367e9e6918e832dc94f36c097fea076",
+    "29": "9421dff4039774d415a41aa1f67e82affbc3e7735be50739b6fe5bcae92e6c73",
+    "43": "fd5089812b04abae5f82d5eac1d43f4f09c72e00c48532950c13ba650a772407"
+  },
+  "data_manifest_sha256": "04cd89354864bdcd3b287ac66f58ea93a330fd272c5c677fe8ef2a40c6971007",
+  "batch": 64,
+  "context": 512,
+  "command_rows_per_mixed_batch": 16,
+  "training": "Restore the original matched locale model and AdamW state for each seed. Both arms see matched locales and uniform start quantiles; the mixed arm replaces 16 of 64 web windows with command windows. Fresh seed-indexed draws; LR ramps from 0.0001 to 0.0003 in 512 updates, then cosine decays to 0.00003 at the final update. FP32, gradient clip 1. Independent restarts per seed and arm.",
+  "checkpoint_policy": "Train round-robin by milestone. Primary comparison uses the largest registered milestone completed by all six models before operational cutoff. Retain current report if training is interrupted. Do not choose the primary checkpoint from test scores.",
+  "cutoff": "2026-12-04T21:55:00-08:00",
+  "evaluation": "Paired corpus control on development at 8655 additional updates",
+  "lr_horizon_steps": 129825,
+  "control_design_sha256": "3ee4b077a5f98a38866e937713fba7d99717367061809b29fe9709f88adf8977"
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-12-02T11:20:00+00:00",
+  "timing": "Follow-up to already scored prior FLORES and York models; specified before any new tagged-model evaluation. MASSIVE is an external held-out test.",
+  "training_protocol_sha256": "f0a26bf536a980dc0d5383ced5fdbcfd4eb2790030b93b8478ad16fb1c085627",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "paired_control": "For each native CUDA tagged run use native CUDA untagged at the same seed (17 from the cross-stack bridge, 29 and 43 from the registered three-seed series). Verify training target counts, initial backbone archive digest, architecture and training stack.",
+  "primary": "Tagged versus untagged fixed mixture at a common frozen neural weight 0.75, FLORES devtest overall top-three misses per 1000; same eligible count distribution and increasing correct prefix.",
+  "secondary": "External typing and assistant commands; prespecified prefix-depth effects, neural-only and training-count BOS controls. No threshold tuning.",
+  "strata": {
+    "all": "Every target character",
+    "bos": "Zero-based target code-point index 0",
+    "early": "Indices 1 through 4 inclusive",
+    "later": "Indices 5 and above"
+  },
+  "methods": [
+    "untagged_fixed",
+    "tagged_fixed",
+    "untagged_transformer",
+    "tagged_transformer",
+    "bos_only_fixed"
+  ],
+  "contrasts": [
+    [
+      "tagged_fixed",
+      "untagged_fixed"
+    ],
+    [
+      "tagged_transformer",
+      "untagged_transformer"
+    ],
+    [
+      "bos_only_fixed",
+      "untagged_fixed"
+    ],
+    [
+      "tagged_fixed",
+      "bos_only_fixed"
+    ]
+  ],
+  "strong_bos": "At the first code point only, replace the untagged fixed mixture candidates using ranks of eligible initial training characters in the supplied locale (counts descending, vocabulary ID ascending to break ties). For all remaining targets reuse untagged fixed exactly. A count predictor needs no fitted neural weights.",
+  "locale_semantics": "Oracle keyboard setting supplied from record locale, not inferred from target text. All York records have English locale. Diagnostic on external non-English commands alone: compare same tagged fixed model with correct locale to that model forced to English for all keystrokes.",
+  "external": "Amazon MASSIVE held-out assistant command test split, 500 aligned IDs chosen by a fixed hash whose rank does not depend on text/model outcomes. Pin exact normalized inputs and hash-selected IDs in separate data manifest before running endpoint scores. York: author source SHA256 7e6e3f230a5b7930ed9446bbd07b90ff0877e93ca04db3215cf2e8fc5d2a7f14, 500 phrases/14310 characters. FLORES devtest: 1012 aligned IDs, 10 languages/1156149 characters.",
+  "overlap": "Check exact normalized CC-100 training-line overlap on all benchmarks. For the novel multilingual benchmark preserve parallelism by removing a whole aligned ID whenever any translation is an exact training line; report all 500 selected as a sensitivity set. Retain distinct source IDs with identical texts and disclose duplicates. Permanent OOV targets are scored as misses and counted separately.",
+  "error_weighting": "Within each language pool misses divided by target positions of that stratum; macro unweighted across represented languages. BOS error is conditional on first-character positions. Positive contrast = left method avoids more misses.",
+  "inference": "CPU float32, batch 8, full gold prefix, BOS/UNK blocked. All trained checkpoints evaluated at the final fixed update.",
+  "uncertainty": "2,000 paired percentile bootstrap draws, seed 230. Resample complete aligned sentence/command IDs jointly over languages, positions and compared methods, or whole York phrases. For mean paired gain across fixed seeds use the same text draw for all seeds; intervals condition on fitted models. Three-seed sample SD and full per-seed results separately convey training variability. Pointwise intervals without multiplicity adjustment or back-end causal claim."
+}

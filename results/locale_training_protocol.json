@@ -1,0 +1,94 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "paired_control": "native CUDA untagged at same seed",
+  "change": "Add one zero-initialized learnable 10x256 locale embedding at each input position.",
+  "metadata": "Supplied keyboard locale; no inference from the target or devtest labels.",
+  "backbone": "Unmodified 4-layer, 4-head, width 256, learned 512-position Transformer with tied embedding/head and 0.1 dropout",
+  "locale_order": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "ru",
+    "ar",
+    "hi",
+    "zh-Hans",
+    "ja",
+    "ko"
+  ],
+  "trainable_parameters": 4510976,
+  "added_parameters": 2560,
+  "budget": {
+    "updates": 8655,
+    "batch": 64,
+    "context": 512,
+    "targets_per_seed": 283607040
+  },
+  "training": "Same CPU-seeded initial backbone, ordered CPU randint windows, CUDA dropout seed, FP32, AdamW(.9,.95), weight decay .1, gradient clip 1 and step-indexed warmup/cosine as fullbudget_train.py. No AMP or TF32.",
+  "data": "Follow pinned CC-100 preparation. Repeat each locale for its original line count in preparation order; apply Python random.Random(0).shuffle, verifying ten line and character counts. Each leading/interior newline takes the following line's locale; the unused terminal position has sentinel 0.",
+  "input_sha256": {
+    "train_char_model.py": "10e6d247d8780c447bb093eeb367b2f9e7d2e8f40ef41b93070d113521ed3d1d",
+    "data/train.txt": "242ea33ed703fdc0513ff5395a638f1cc1768da175711b4bf83b5ea22332c943",
+    "data/vocab.json": "7db9eb4312746491b78e7159ae5bf24e2621177b420d3f3b64489dd8502c8bb6",
+    "data/stats.json": "041de3562120225afb649aec0f06eccd61297b0677b8135390d5a7953c2df909"
+  },
+  "train_data_audit": {
+    "per_language": {
+      "en": {
+        "lines": 7831,
+        "characters": 992209
+      },
+      "de": {
+        "lines": 5341,
+        "characters": 994687
+      },
+      "fr": {
+        "lines": 6421,
+        "characters": 993657
+      },
+      "es": {
+        "lines": 5733,
+        "characters": 994358
+      },
+      "ru": {
+        "lines": 5276,
+        "characters": 994813
+      },
+      "ar": {
+        "lines": 6273,
+        "characters": 994262
+      },
+      "hi": {
+        "lines": 10276,
+        "characters": 989751
+      },
+      "zh-Hans": {
+        "lines": 10059,
+        "characters": 990040
+      },
+      "ja": {
+        "lines": 15414,
+        "characters": 984706
+      },
+      "ko": {
+        "lines": 12377,
+        "characters": 987883
+      }
+    },
+    "locale_bytes_sha256": "a1f6fcf4c1226d8fcd38832cde41e02bb34764f1d0011b0e8dd103d0026c158d",
+    "corpus_codepoints": 10001368,
+    "lines": 85001
+  },
+  "code_sha256": {
+    "fullbudget_train.py": "662e7edb17c566ffab6b4686c4e1b75d56bf5089518f950a4733184107715aee",
+    "locale_model.py": "810a7fee0df8038ba3f8b7f24e4b2f09d65939f68ed0baea48d91b90f4dbd5ef",
+    "locale_train.py": "a3c7bfaa38ad1ef6d93578426fe3626b6817df1341edba7e772a7644cfdad1b4"
+  },
+  "preparation_code_sha256": "64e6066600c175b3a11e5a10768babaaad39d606409d35e91b7f85be4c474090",
+  "checkpoint": "Final fixed optimizer update only. Restart includes both RNGs and AdamW state.",
+  "endpoint": "Previously scored FLORES devtest and 500 English typing phrases are follow-up tests. Retain all paired seeds independently of test outcomes."
+}

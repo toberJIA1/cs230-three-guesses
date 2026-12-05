@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "parent_step": 34620,
+  "parent_sha256": {
+    "17": "ac8b3ef1d77a758585ea6452aa241e2355572dddaf1f83a753099ce8bec06910",
+    "29": "0cdec75f129ccdefc36ce2027a71f66a977a6ac976a5f5737e1847752431b120",
+    "43": "386c3ff6fe72bec1ee7a891964a28325daea8fb95a91faf7ddcf5b8b0ed0a19c"
+  },
+  "data_manifest_sha256": "23584fb9f82812e3aa31f4de1a6707a97258791585b8a736469166219486c3d1",
+  "official_massive_sha256": "7df623fd2d300a4d235d6ee5bd396c9a28258d3a0ccb29abdb054506eba153f8",
+  "steps": 512,
+  "batch": 32,
+  "slates_per_prefix": 4,
+  "reward_weight": 0.5,
+  "lr": 2e-05,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "weight_decay": 0.1,
+  "clip": 1.0,
+  "neural_weight": 0.75,
+  "training": "Three previously frozen general-lexicon mixed models. For each seed, full-parameter MPS AdamW with fresh state for both arms. Matched contexts and dropout seeds. Sample languages uniformly, then positions uniformly within that language from the 9609 retained MASSIVE TRAIN IDs. CE arm minimizes neural next-character cross-entropy. CE+bandit adds REINFORCE on an ordered three-character slate drawn without replacement from the deployed mixture, using a leave-one-out baseline across four independent slates. Reward is one if the observed next character is in the slate. Eligible actions exclude BOS/UNK. The next prefix is fixed, so this is a simulated one-decision contextual bandit, not human preference learning.",
+  "evaluation": "Freeze both endpoints at update 512. Primary: deterministic top-three coverage with shared original lexicon and 0.75 neural interpolation on 512 hash-ranked aligned MASSIVE DEV IDs, excluding the 256 earlier development IDs, any normalized text duplicated in those earlier IDs, and any normalized original training-line overlap. Rank by SHA256(cs230-bandit-check: + decimal ID). Secondary: the original 398 FLORES development IDs, top-one and first-character rates. Report unchanged parent, CE-only and CE+bandit. Primary contrast CE+bandit minus CE-only, three paired seeds and 2000 aligned-ID draws with seed 230. No changes to primary long-run training or independent test sets."
+}

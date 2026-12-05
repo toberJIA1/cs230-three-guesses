@@ -1,0 +1,7 @@
+{
+  "status": "Secondary operating-point experiment proposed after seed 17 at 2,164 extra updates and after inspecting its initial development scores, before terminal test scoring.",
+  "parent_experiment": "Use the same terminal common checkpoint as the primary analysis, for all three mixed-arm seeds.",
+  "context": "Simulate a command entry field that supplies the mode and locale. Use the locale-specific command-training lexicon in that field. General text retains the shared original lexicon. Separately measure applying command mode to FLORES and York to show the cost or benefit of incorrect mode assignment.",
+  "selection": "For each shared completed milestone fit a single interpolation weight from [0,0.25,0.5,0.75,1] using only macro MASSIVE development top-three accuracy averaged equally over the three seeds. Tie-break smaller neural weight. Lock the terminal weight from the terminal development sets and use only that weight for test. Explore the first seed on development for implementation QA; no choice of checkpoint or mixture grid from those QA scores.",
+  "comparisons": "Terminal MASSIVE test: adapted mixture versus command-only 7-gram and versus original-lexicon mixed Transformer. All three seeds, same filtered aligned IDs and the primary 2000-draw text bootstrap. Also report top-one, first-key hits and general-text sensitivity to applying command mode. Static keyboard replay; metadata supplied, no human speed measurements."
+}

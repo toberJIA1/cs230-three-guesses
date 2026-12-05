@@ -1,0 +1,72 @@
+{
+  "protocol": "Batch one. Model and lexicon resident; from in-memory prefix to three Unicode outputs. CPU float32, one PyTorch intra/inter-op thread, no display or input hardware. Uncached Transformer prefix with last-state output projection. LSTM carries hidden and cell states within sentence.",
+  "quantile": "Pooled keystrokes, nearest-rank quantile. Sentence and method order shuffled with seed 23004.",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.7",
+  "torch": "2.15.0",
+  "source_split": "FLORES-200 dev",
+  "languages": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "ja",
+    "ko",
+    "ru",
+    "zh-Hans"
+  ],
+  "warmup_id": 994,
+  "timed_ids": [
+    389,
+    291,
+    144,
+    300
+  ],
+  "sentences_per_method": 40,
+  "methods": {
+    "ngram": {
+      "positions": 4279,
+      "calls": 0,
+      "top3_hits": 2918,
+      "p50_ms": 0.030375,
+      "p95_ms": 0.10775
+    },
+    "transformer": {
+      "positions": 4279,
+      "calls": 4279,
+      "top3_hits": 2999,
+      "p50_ms": 1.801334,
+      "p95_ms": 3.070291
+    },
+    "lstm": {
+      "positions": 4279,
+      "calls": 4279,
+      "top3_hits": 2947,
+      "p50_ms": 0.238333,
+      "p95_ms": 0.317625
+    },
+    "fixed": {
+      "positions": 4279,
+      "calls": 4279,
+      "top3_hits": 3042,
+      "p50_ms": 1.920334,
+      "p95_ms": 3.254583
+    },
+    "learned": {
+      "positions": 4279,
+      "calls": 4279,
+      "top3_hits": 3042,
+      "p50_ms": 1.934417,
+      "p95_ms": 3.307666
+    },
+    "cascade": {
+      "positions": 4279,
+      "calls": 3005,
+      "top3_hits": 3032,
+      "p50_ms": 1.476667,
+      "p95_ms": 3.140583
+    }
+  }
+}
