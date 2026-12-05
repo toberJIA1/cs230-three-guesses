@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "0e978f8eb7d7159c520dbf97e4958a6ed60ae1eece77c38239b475f12cbfed82",
+  "arm": "tagged",
+  "extra_steps": 8655,
+  "total_steps": 17310,
+  "checkpoint_sha256": "5ea2bd84dd85a7153dbd6f76efc9b1e9fdc7aac7a8e337308fd323d07405b4ca",
+  "sampled_targets": 567214080,
+  "window_sha256": "6c0e793a03628f645f3295f4b952411c189d2d641678413593af60892364535b"
+}
