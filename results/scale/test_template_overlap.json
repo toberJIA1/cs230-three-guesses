@@ -1,0 +1,30 @@
+{
+  "protocol_sha256": "ffa39c45a1b49c1b122854451005de3507cfd42df5a1d552021a9daffde4aa41",
+  "common_additional_steps": 69240,
+  "strata": {
+    "lower": {
+      "aligned_ids": 2628,
+      "top3_percent": {
+        "web": 65.15835879934959,
+        "mixed": 77.16027592348993
+      },
+      "mixed_minus_web_pp": 12.001917124140348,
+      "ci95": [
+        11.743889320915093,
+        12.24223393665119
+      ]
+    },
+    "higher": {
+      "aligned_ids": 346,
+      "top3_percent": {
+        "web": 65.0950126553538,
+        "mixed": 81.13549163145531
+      },
+      "mixed_minus_web_pp": 16.04047897610151,
+      "ci95": [
+        15.469015818582164,
+        16.596113389819237
+      ]
+    }
+  }
+}
