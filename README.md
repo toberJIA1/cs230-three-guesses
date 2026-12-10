@@ -2,6 +2,8 @@
 
 Can a keyboard offer just three next characters and still help someone write with eye gaze or a single switch? This Stanford CS230 project evaluates a character Transformer and a 7-gram predictor across ten languages. The replay gives the keyboard the correct prefix and counts one visit to the full character grid whenever the intended character is missing. We measure shortlist coverage and decoder latency. No participants used the keyboard in this study.
 
+[![Three Guesses, Ten Languages: final project poster](cs230-poster.jpg)](poster/cs230-poster-24x18.pdf)
+
 ## What changes when the training text changes?
 
 Each neural model starts from the same locale-conditioned checkpoint as its matched counterpart. In the mixed condition, assistant commands replace one quarter of the web windows. Both conditions use the same inference lexicon. Top-three coverage is averaged equally over languages and across three training seeds at 69,240 additional updates.
